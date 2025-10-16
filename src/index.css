@@ -1,0 +1,139 @@
+/* Reset & body */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  transition: background 0.5s ease;
+}
+
+/* Dynamic backgrounds based on weather */
+body.clear {
+  background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+
+body.clouds {
+  background: linear-gradient(to right, #bdc3c7, #2c3e50);
+}
+
+body.rain {
+  background: linear-gradient(to right, #4e54c8, #8f94fb);
+}
+
+body.snow {
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+}
+
+body.thunderstorm {
+  background: linear-gradient(to right, #232526, #414345);
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  justify-content: space-around;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 12px 0;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 800px;
+  background: linear-gradient(to right, rgba(251, 251, 121, 0.632), rgb(226, 176, 83));
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Input & Button */
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+  width: 50%;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #0077cc;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* Card for weather info */
+.card {
+  margin-top: 20px;
+  padding: 15px 20px;
+  border-radius: 12px;
+  background: #f0f8ff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #0077cc;
+}
+
+.card p {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+/* Forecast grid */
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+}
+
+.forecast-grid img {
+  width: 60px;
+  height: 60px;
+}
+
+/* Search history */
+.history {
+  margin-top: 15px;
+}
+
+.history button {
+  background-color: #ff8c00;
+}
+
+.history button:hover {
+  background-color: #e07b00;
+}
